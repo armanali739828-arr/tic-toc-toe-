@@ -1,0 +1,177 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #17152e, #292451);
+  color: white;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 430px;
+  padding: 30px 22px;
+  text-align: center;
+  border-radius: 22px;
+  background: #211e3e;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+h1 {
+  font-size: 36px;
+  color: #a99bff;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #aaa6c7;
+  margin-bottom: 25px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.04);
+}
+
+.mode-buttons,
+.difficulty,
+.game-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.mode-buttons button,
+.difficulty button {
+  padding: 11px 16px;
+  border-radius: 9px;
+  background: #39345e;
+  color: white;
+}
+
+.active {
+  background: #7965ed !important;
+  color: white;
+}
+
+.sound-btn {
+  padding: 9px 18px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #39345e;
+  color: white;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 15px 0 25px;
+}
+
+.score {
+  flex: 1;
+  padding: 13px 5px;
+  border-radius: 12px;
+  background: #302b50;
+}
+
+.score h3 {
+  font-size: 13px;
+  color: #bdb6e8;
+  margin-bottom: 8px;
+}
+
+.score span {
+  font-size: 27px;
+  font-weight: bold;
+  color: #a99bff;
+}
+
+#status {
+  font-size: 19px;
+  margin-bottom: 18px;
+  color: #e4dfff;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 330px;
+  margin: auto;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border-radius: 13px;
+  background: #39345e;
+  color: white;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.cell.x {
+  color: #65d9ff;
+}
+
+.cell.o {
+  color: #ff8eae;
+}
+
+.cell.winner {
+  background: #51458e;
+  box-shadow: 0 0 15px #8e7cff;
+}
+
+.game-buttons {
+  margin-top: 25px;
+  margin-bottom: 0;
+}
+
+.game-buttons button {
+  padding: 13px 20px;
+  border-radius: 9px;
+  background: #7965ed;
+  color: white;
+}
+
+#resetBtn {
+  background: #39345e;
+}
+
+@media (max-width: 400px) {
+  .game-container {
+    padding: 25px 14px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .cell {
+    font-size: 45px;
+  }
+
+  .mode-buttons button,
+  .difficulty button {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
